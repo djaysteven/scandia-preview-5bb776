@@ -435,8 +435,8 @@ button, input, select, textarea { font: inherit; }
 }
 .footer-inner { display: grid; gap: 1rem; }
 .footer-addr { font-size: 0.88rem; color: var(--muted); }
-.vantage-credit { display: flex; align-items: center; gap: 0.65rem; margin-top: 1rem; font-size: 0.85rem; }
-.vantage-credit img { height: 1.6rem; width: auto; }
+.rocketnest-credit { display: flex; align-items: center; gap: 0.65rem; margin-top: 1rem; font-size: 0.85rem; }
+.rocketnest-credit img { height: 1.6rem; width: auto; }
 .footer-compare { color: var(--sea); font-weight: 600; text-decoration: none; }
 .demo-note { font-size: 0.78rem; color: var(--muted); margin: 0; }
 
@@ -1340,19 +1340,19 @@ html[lang="th"] .hero h1 {
 }
 .member-band h3 { margin: 0 0 0.4rem; }
 .member-band p { margin: 0; color: var(--muted); }
-.vantage-credit {
+.rocketnest-credit {
   display: flex;
   align-items: center;
   gap: 0.65rem;
   margin-top: 1rem;
   flex-wrap: wrap;
 }
-.vantage-credit img {
+.rocketnest-credit img {
   height: 28px;
   width: auto;
   opacity: 0.9;
 }
-.vantage-credit span { font-size: 0.8rem; color: var(--muted); }
+.rocketnest-credit span { font-size: 0.8rem; color: var(--muted); }
 .social-row { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem; }
 .social-row a {
   display: inline-flex; align-items: center; gap: 0.35rem;
